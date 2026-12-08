@@ -1,0 +1,67 @@
+﻿Work Item Type,Title,Test Step,Step Action,Step Expected,Area Path,Assigned To,State
+Test Case,Verify navigation to BOA Homepage,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,Precodition:User logged in with BOA access,"
+",,,
+,,2,"Navigate to My Groups
+Review existing Groups list",Existing Group entities and functionality remain unchanged,,,
+,,3,Access existing Working Group,Working Group functionality remains unaffected,,,
+,,4,Access Task Force,Task Force functionality remains unaffected,,,
+,,5,Access User management,User Management functionality remains unaffected,,,
+,,6,Observe page layout,"BOARDS appears as a distinct section separate from Groups
+BOA entry is displayed under BOARDS",,,
+,,7,Verify BOARDS section label formatting,BOARDS label follows design specification,,,
+,,8,Hover on BOA,Entry behaves as selected,,,
+,,9,Click BOA,BOA Homepage opens successfully,,,
+,,10,check board name,Board name/identifier is clearly displayed,,,
+,,11,Verify selected BOA menu item state,Active/selected menu indication is correctly displayed,,,
+,,12,Check breadscrumb,displayed correctly,,,
+,,13,click on Parent ,redirects to Parent,,,
+Test Case,Check BOA homePage after refresh and Browser navigation ,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,"Precodition:User logged in with BOA access, on BOA Homepage",,,,
+,,2, Click browser Back button,User returns to My Groups page,,,
+,,3,Click browser forward button,User redirects to BOA page,,,
+,,4,Refresh the BOA page,BOA homepage loads successfully,,,
+Test Case,Verify authorised user can view BOA,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,"Precondition: Login with account having BOA access from My Groups, those that are part of the Board BOR","
+",,,
+,,2,Open My Groups,BOA is visible,,,
+,,3,Enter BOA URL directly,BOA Homepage loads successfully,,,
+Test Case,Verify BOA is not visible to user without BOA permissions,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,"Precondition: User logged in without BOA access , users are not part of the board","
+",,,
+,,2,Open My Groups,BOA entry is not displayed,,,
+,,3,Enter BOA Homepage URL directly,Access denied or user redirected according to security rules,,,
+Test Case,Verify My Groups page behaviour across supported browsers,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,"Precondition: Supported browsers available (chrome, mozilla, edge)",,,,
+,,2,Open My Groups in each browser,BOARDS section appears consistently,,,
+,,3,Navigate to BOA Homepage in each browser,Homepage loads correctly,,,
+Test Case,Check Board of Appeal details page,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,"Precondition: board exists with members
+user is on the board","
+",,,
+,,2,Check the details,"Details exist:
+title
+code
+breadcrumbs
+description
+Annual declaration
+Key people
+members
+Footer",,,
+,,3,Check key people,"chair and vicechair are presented with their role
+ secretariat, contractor are presented as Acer Contact
+members, alternate, observers are not present in this section",,,
+,,4,check Members section,"displayed in a list , having email, name, organisation, can vote, role being displayed",,,
+,,5,Check actions for members section,"view, edit and remove icons",,,
+Test Case,Check Can Vote column roles on Board - BOA,,,,ACER,Sorina Cristian <sorina.cristian@amdaris.com>,Closed
+,,1,Precondition: BOA with all members exists,"
+",,,
+,,2,"User is on BOA board page details
+check the Members list",Can Vote column exists,,,
+,,3,Member can vote,yes,,,
+,,4,Observer can vote,no,,,
+,,5,Chair can vote,yes,,,
+,,6,vice-chair can vote,yes,,,
+,,7,secretariat can vote,no,,,
+,,8,contractor can vote,no,,,
+,,9,alternate can vote,yes,,,

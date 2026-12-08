@@ -1,0 +1,16 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+data/
+
+# Files containing credentials
+.vscode/settings.json
+Templates/Untitled-1.json
+unified-config.json
+unified-config-new-project.json
+Info to test/bugs_export.csv
+.tmp/
